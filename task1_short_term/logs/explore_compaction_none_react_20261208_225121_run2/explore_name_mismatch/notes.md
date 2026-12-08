@@ -1,0 +1,7 @@
+Confirmed transform module registration mismatches from all 50 @register decorators under src/lumen/transforms/*.py:
+clip_max_score:clip_alt_score
+default_fill_count:default_alt_count
+default_fill_value:default_alt_value
+filter_eq_price:filter_alt_price
+rename_count:rename_alt_count
+scale_weight:scale_alt_weight
