@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" font-family="sans-serif" font-size="12">
+<rect width="640" height="360" fill="white"/>
+<text x="60" y="22" font-size="14" font-weight="bold">Mean steps per sequence task</text>
+<line x1="60" y1="310.0" x2="470" y2="310.0" stroke="#e5e5e5"/>
+<text x="52" y="314.0" text-anchor="end">0</text>
+<line x1="60" y1="242.5" x2="470" y2="242.5" stroke="#e5e5e5"/>
+<text x="52" y="246.5" text-anchor="end">5</text>
+<line x1="60" y1="175.0" x2="470" y2="175.0" stroke="#e5e5e5"/>
+<text x="52" y="179.0" text-anchor="end">10</text>
+<line x1="60" y1="107.5" x2="470" y2="107.5" stroke="#e5e5e5"/>
+<text x="52" y="111.5" text-anchor="end">15</text>
+<line x1="60" y1="40.0" x2="470" y2="40.0" stroke="#e5e5e5"/>
+<text x="52" y="44.0" text-anchor="end">20</text>
+<text x="60.0" y="328" text-anchor="middle">1</text>
+<text x="142.0" y="328" text-anchor="middle">2</text>
+<text x="224.0" y="328" text-anchor="middle">3</text>
+<text x="306.0" y="328" text-anchor="middle">4</text>
+<text x="388.0" y="328" text-anchor="middle">5</text>
+<text x="470.0" y="328" text-anchor="middle">6</text>
+<text x="265.0" y="350" text-anchor="middle">sequence task (project change before task 4)</text>
+<line x1="265.0" y1="40" x2="265.0" y2="310" stroke="#999" stroke-dasharray="4 3"/>
+<text x="14" y="175.0" transform="rotate(-90 14 175.0)" text-anchor="middle">steps</text>
+<polyline points="55.5,202.0 137.5,202.0 219.5,195.2 301.5,94.0 383.5,161.5 465.5,215.5" fill="none" stroke="#8c8c8c" stroke-width="2.2"/>
+<circle cx="55.5" cy="202.0" r="3.5" fill="#8c8c8c"/>
+<circle cx="137.5" cy="202.0" r="3.5" fill="#8c8c8c"/>
+<circle cx="219.5" cy="195.2" r="3.5" fill="#8c8c8c"/>
+<circle cx="301.5" cy="94.0" r="3.5" fill="#8c8c8c"/>
+<circle cx="383.5" cy="161.5" r="3.5" fill="#8c8c8c"/>
+<circle cx="465.5" cy="215.5" r="3.5" fill="#8c8c8c"/>
+<line x1="485" y1="50" x2="505" y2="50" stroke="#8c8c8c" stroke-width="3"/>
+<text x="510" y="54">M0 no memory</text>
+<polyline points="58.5,202.0 140.5,188.5 222.5,202.0 304.5,107.5 386.5,195.2 468.5,188.5" fill="none" stroke="#2b6cb0" stroke-width="2.2"/>
+<circle cx="58.5" cy="202.0" r="3.5" fill="#2b6cb0"/>
+<circle cx="140.5" cy="188.5" r="3.5" fill="#2b6cb0"/>
+<circle cx="222.5" cy="202.0" r="3.5" fill="#2b6cb0"/>
+<circle cx="304.5" cy="107.5" r="3.5" fill="#2b6cb0"/>
+<circle cx="386.5" cy="195.2" r="3.5" fill="#2b6cb0"/>
+<circle cx="468.5" cy="188.5" r="3.5" fill="#2b6cb0"/>
+<line x1="485" y1="70" x2="505" y2="70" stroke="#2b6cb0" stroke-width="3"/>
+<text x="510" y="74">M1 memory file</text>
+<polyline points="61.5,215.5 143.5,195.2 225.5,215.5 307.5,114.2 389.5,188.5 471.5,181.8" fill="none" stroke="#d9480f" stroke-width="2.2"/>
+<circle cx="61.5" cy="215.5" r="3.5" fill="#d9480f"/>
+<circle cx="143.5" cy="195.2" r="3.5" fill="#d9480f"/>
+<circle cx="225.5" cy="215.5" r="3.5" fill="#d9480f"/>
+<circle cx="307.5" cy="114.2" r="3.5" fill="#d9480f"/>
+<circle cx="389.5" cy="188.5" r="3.5" fill="#d9480f"/>
+<circle cx="471.5" cy="181.8" r="3.5" fill="#d9480f"/>
+<line x1="485" y1="90" x2="505" y2="90" stroke="#d9480f" stroke-width="3"/>
+<text x="510" y="94">M2 model store</text>
+<polyline points="64.5,208.8 146.5,195.2 228.5,215.5 310.5,60.2 392.5,181.8 474.5,208.8" fill="none" stroke="#2f855a" stroke-width="2.2"/>
+<circle cx="64.5" cy="208.8" r="3.5" fill="#2f855a"/>
+<circle cx="146.5" cy="195.2" r="3.5" fill="#2f855a"/>
+<circle cx="228.5" cy="215.5" r="3.5" fill="#2f855a"/>
+<circle cx="310.5" cy="60.2" r="3.5" fill="#2f855a"/>
+<circle cx="392.5" cy="181.8" r="3.5" fill="#2f855a"/>
+<circle cx="474.5" cy="208.8" r="3.5" fill="#2f855a"/>
+<line x1="485" y1="110" x2="505" y2="110" stroke="#2f855a" stroke-width="3"/>
+<text x="510" y="114">M2 + guard</text>
+</svg>

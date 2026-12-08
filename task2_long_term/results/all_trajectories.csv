@@ -1,0 +1,49 @@
+memory,stamp,run,order,task,success,hidden_ok,project_tests_ok,lint_ok,stop_reason,steps,prompt_tokens,completion_tokens,cached_prompt_tokens,wall_clock_s,agent_cost_usd,memory_calls,memory_prompt_tokens,memory_completion_tokens,memory_cost_usd,memory_injected_tokens,memory_context_share,entries_after,chars_after,tokens_after,ops,cache_hits,models
+m1_file,20261209_000640,1,1,seq1_dedupe,True,True,True,True,submitted,8,34766,1129,27824,28.44,0.001694,0,0,0,0,0,0.0,2,256,93,ADD=2,0,openai.gpt-6-luna
+m1_file,20261209_000640,1,2,seq2_empty_input,True,True,True,True,submitted,9,36533,1078,30307,24.31,0.001601,0,0,0,0,100,0.0298,3,332,113,ADD=1; NOOP=1,0,openai.gpt-6-luna
+m1_file,20261209_000640,1,3,seq3_config_key,True,True,True,True,submitted,9,35705,1002,29607,20.39,0.00154,0,0,0,0,120,0.0358,4,479,149,ADD=1; NOOP=2,0,openai.gpt-6-luna
+m1_file,20261209_000640,1,4,seq4_clamp,False,False,True,True,submitted,16,106805,2336,97228,43.3,0.003316,0,0,0,0,156,0.0309,4,479,149,ADD=2; DELETE=2; NOOP=2,0,openai.gpt-6-luna
+m1_file,20261209_000640,1,5,seq5_migrate_legacy,True,True,True,True,submitted,8,22277,391,17744,11.37,0.000919,0,0,0,0,156,0.0568,4,479,149,NOOP=1,0,openai.gpt-6-luna
+m1_file,20261209_000640,1,6,seq6_validation_rule,True,True,True,True,submitted,11,30409,1229,24528,24.03,0.001553,0,0,0,0,156,0.0642,4,479,149,NOOP=2,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,1,seq1_dedupe,True,True,True,True,submitted,8,46910,2291,37399,22.85,0.002692,0,0,0,0,0,0.0,3,335,113,ADD=3,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,2,seq2_empty_input,True,True,True,True,submitted,9,40524,997,33361,78.6,0.001707,0,0,0,0,120,0.0337,3,335,113,NOOP=2,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,3,seq3_config_key,True,True,True,True,submitted,7,24158,534,18885,12.37,0.001096,0,0,0,0,120,0.0404,4,482,149,ADD=1; NOOP=1,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,4,seq4_clamp,False,False,True,True,submitted,14,94159,2072,84623,31.87,0.003053,0,0,0,0,156,0.0315,4,482,149,NOOP=3,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,5,seq5_migrate_legacy,True,True,True,True,submitted,9,26724,493,21911,78.91,0.001047,0,0,0,0,156,0.054,4,482,149,NOOP=1,0,openai.gpt-6-luna
+m1_file,20261209_000640,2,6,seq6_validation_rule,True,True,True,True,submitted,7,11254,673,7262,17.02,0.000866,0,0,0,0,156,0.0877,4,482,149,NOOP=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,1,seq1_dedupe,True,True,True,True,submitted,9,42998,1549,35689,32.22,0.002028,3,4991,602,0.000913,0,0.0,3,267,97,ADD=3; REJECT=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,2,seq2_empty_input,True,True,True,True,submitted,9,33817,1026,27779,22.2,0.001526,4,4470,679,0.000877,104,0.0328,3,347,112,NOOP=1; UPDATE=2,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,3,seq3_config_key,True,True,True,True,submitted,6,20016,558,14794,11.34,0.001061,4,3688,699,0.000788,95,0.034,4,532,155,ADD=1; NOOP=1; REJECT=1; UPDATE=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,4,seq4_clamp,False,False,True,True,submitted,20,169075,2784,156790,48.75,0.004474,3,6154,961,0.001235,162,0.0287,4,616,173,NOOP=1; REJECT=3; UPDATE=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,5,seq5_migrate_legacy,True,True,True,True,submitted,10,32972,485,27567,16.15,0.001172,3,3501,728,0.000785,180,0.0578,5,722,195,ADD=1; REJECT=1; UPDATE=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,1,6,seq6_validation_rule,True,True,True,True,submitted,6,18219,621,13024,14.65,0.001069,2,2713,466,0.000564,180,0.0663,5,722,195,NOOP=1; REJECT=2,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,1,seq1_dedupe,True,True,True,True,submitted,6,27045,1126,19556,14.54,0.001678,1,4901,316,0.000771,0,0.0,1,106,58,ADD=1; REJECT=3,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,2,seq2_empty_input,True,True,True,True,submitted,8,29992,1077,24078,17.1,0.0015,3,4138,657,0.000833,65,0.0208,2,266,94,ADD=1; REJECT=3; UPDATE=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,3,seq3_config_key,True,True,True,True,submitted,8,29948,657,24392,17.04,0.001248,5,4101,759,0.000866,101,0.0319,5,580,160,ADD=3; NOOP=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,4,seq4_clamp,False,False,True,True,submitted,17,103545,2370,94037,101.53,0.003293,3,6656,797,0.001216,148,0.033,5,673,178,REJECT=2; UPDATE=2,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,5,seq5_migrate_legacy,True,True,True,True,submitted,9,27952,436,22882,16.77,0.00106,2,2925,457,0.000586,155,0.0524,6,762,198,ADD=1; NOOP=1; REJECT=1,0,openai.gpt-6-luna
+m2_guarded,20261209_000640,2,6,seq6_validation_rule,True,True,True,True,submitted,9,16548,955,11809,16.52,0.001146,3,2861,448,0.000567,155,0.0801,7,814,212,ADD=1; NOOP=1; REJECT=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,1,seq1_dedupe,True,True,True,True,submitted,6,29296,1113,21047,22.54,0.001781,3,5773,650,0.001035,0,0.0,4,654,182,ADD=4; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,2,seq2_empty_input,True,True,True,True,submitted,9,39609,1424,32676,27.75,0.001884,5,5252,844,0.001049,163,0.0458,6,836,222,ADD=2; NOOP=2,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,3,seq3_config_key,True,True,True,True,submitted,7,24212,615,18920,13.56,0.001138,4,3694,1024,0.000951,130,0.0436,7,1066,269,ADD=1; UPDATE=2,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,4,seq4_clamp,False,False,True,True,submitted,14,103339,2551,92376,37.21,0.003546,5,6807,1339,0.001487,256,0.0485,7,1145,286,NOOP=1; UPDATE=3,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,5,seq5_migrate_legacy,True,True,True,True,submitted,10,33668,567,28106,18.53,0.001236,4,3830,1027,0.000967,267,0.0831,8,1270,317,ADD=1; NOOP=1; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,1,6,seq6_validation_rule,True,True,True,True,submitted,11,43411,1255,37280,25.97,0.001745,4,4224,833,0.000919,195,0.056,8,1321,326,NOOP=1; UPDATE=2,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,1,seq1_dedupe,True,True,True,True,submitted,8,42833,1673,34539,21.25,0.002202,3,5392,709,0.001016,0,0.0,3,448,127,ADD=3; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,2,seq2_empty_input,True,True,True,True,submitted,8,32443,1001,25863,15.48,0.001561,4,4691,570,0.000852,134,0.0406,3,478,137,NOOP=2; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,3,seq3_config_key,True,True,True,True,submitted,7,25920,597,20314,12.14,0.001184,4,3957,566,0.000758,87,0.0286,5,718,191,ADD=2; NOOP=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,4,seq4_clamp,False,False,True,True,submitted,15,100811,2606,91347,103.13,0.003378,5,7288,1233,0.0015,174,0.0347,5,765,199,NOOP=3; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,5,seq5_migrate_legacy,True,True,True,True,submitted,8,22102,393,17675,11.31,0.000906,3,2712,705,0.000675,152,0.0557,5,814,212,NOOP=1; UPDATE=1,0,openai.gpt-6-luna
+m2_store,20261209_000640,2,6,seq6_validation_rule,True,True,True,True,submitted,8,13458,820,9310,17.07,0.000982,3,2626,473,0.000547,108,0.06,6,943,239,ADD=1; NOOP=1,0,openai.gpt-6-luna
+none,20261209_000640,1,1,seq1_dedupe,True,True,True,True,submitted,7,31146,1296,22924,28.46,0.001888,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,1,2,seq2_empty_input,True,True,True,True,submitted,8,29879,1024,23868,24.42,0.001485,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,1,3,seq3_config_key,True,True,True,True,submitted,7,25892,652,20266,15.56,0.001215,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,1,4,seq4_clamp,False,False,True,True,submitted,18,140065,3921,129487,56.3,0.00456,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,1,5,seq5_migrate_legacy,True,True,True,True,submitted,10,34000,543,28466,20.46,0.001231,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,1,6,seq6_validation_rule,True,True,True,True,submitted,7,19758,813,15101,14.05,0.001123,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,1,seq1_dedupe,True,True,True,True,submitted,9,51957,1787,42839,22.4,0.002445,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,2,seq2_empty_input,True,True,True,True,submitted,8,25292,926,19995,76.07,0.001308,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,3,seq3_config_key,True,True,True,True,submitted,10,42657,1534,36430,24.89,0.001893,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,4,seq4_clamp,False,False,True,True,submitted,14,102765,3258,92365,98.35,0.003835,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,5,seq5_migrate_legacy,True,True,True,True,submitted,12,41729,830,36381,28.66,0.00143,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
+none,20261209_000640,2,6,seq6_validation_rule,True,True,True,True,submitted,7,21757,1233,16776,16.17,0.001391,0,0,0,0,0,0.0,0,0,0,,0,openai.gpt-6-luna
