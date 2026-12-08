@@ -11,3 +11,17 @@ __pycache__/
 runs/
 results/
 logs/
+
+# Task folders: the logs and results we SUBMIT must be in git
+!task1_short_term/logs/
+!task1_short_term/results/
+!task2_long_term/logs/
+!task2_long_term/results/
+!task3_economics/logs/
+!task3_economics/results/
+!task4_agent_types/logs/
+!task4_agent_types/results/
+# but never the agent's workspaces (copies of lumen)
+workspace*/
+# VS Code extension telemetry
+.github/modernize/
