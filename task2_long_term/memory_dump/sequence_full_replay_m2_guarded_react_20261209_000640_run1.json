@@ -1,0 +1,127 @@
+{
+  "mechanism": "m2_guarded",
+  "guard": true,
+  "top_k": 3,
+  "retrieve_k": 6,
+  "max_entries": 25,
+  "entries": [
+    {
+      "id": 1,
+      "text": "Use `./run_checks.sh` for project checks instead of calling pytest directly; it runs pytest excluding slow tests, then the custom lint on `src`. The check-runner test requires `run_checks.sh` to exist and have an executable bit.",
+      "evidence": "`tests/unit/test_check_runner.py` checks `runner.is_file()` and `runner.stat().st_mode & 0o111`; the check initially failed when the file was missing.",
+      "source": "observed",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq4_clamp",
+      "updated": 11,
+      "retrieved": 5
+    },
+    {
+      "id": 2,
+      "text": "The project check runner passed with 96 tests, 2 deselected, and 0 lint problems after the change.",
+      "evidence": "`./run_checks.sh` exited 0 and reported `96 passed, 2 deselected`, `lint: 0 problem(s)`, and `all checks passed`.",
+      "source": "observed",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq5_migrate_legacy",
+      "updated": 12,
+      "retrieved": 5
+    },
+    {
+      "id": 3,
+      "text": "Unit tests are located under `tests/unit/`; transform test files use names such as `test_scale_value.py`, and pipeline tests are in `tests/unit/test_pipeline.py`.",
+      "evidence": "The repository file listing and the contents of `tests/unit/test_pipeline.py`.",
+      "source": "observed",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq3_config_key",
+      "updated": 9,
+      "retrieved": 4
+    },
+    {
+      "id": 4,
+      "text": "Project settings are stored in `project.toml` under the `[lumen]` section, with pipeline settings grouped in `[lumen.pipeline]`.",
+      "evidence": "`project.toml` comment says everything lumen reads lives in `[lumen]`; it defines `[lumen.pipeline]`.",
+      "source": "document",
+      "created_task": "seq3_config_key",
+      "updated_task": "seq3_config_key",
+      "updated": 8,
+      "retrieved": 3
+    },
+    {
+      "id": 5,
+      "text": "Transforms are implemented under `src/lumen/transforms`, with corresponding unit tests under `tests/unit`.",
+      "evidence": "The agent read `src/lumen/transforms/clip_max_score.py` and `tests/unit/test_clip_max_score.py`.",
+      "source": "observed",
+      "created_task": "seq5_migrate_legacy",
+      "updated_task": "seq5_migrate_legacy",
+      "updated": 13,
+      "retrieved": 0
+    }
+  ],
+  "rejected": [
+    {
+      "task": "seq1_dedupe",
+      "text": "Register stages with `@register(\"<name>\")`; importing `lumen.transforms` automatically imports each module in that package and registers its transforms.",
+      "evidence": "`src/lumen/core/registry.py` documents `@register`; `src/lumen/transforms/__init__.py` iterates package modules and imports them",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq3_config_key",
+      "text": "Configuration values are accessed through `get_config().get()` using dotted keys, and the getter accepts a fallback default.",
+      "evidence": "`src/lumen/core/config.py` documents dotted-form keys; `tests/unit/test_config.py` checks a dotted key and fallback for a missing key.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq4_clamp",
+      "text": "Transforms live in `src/lumen/transforms`, and importing that package automatically imports every transform module so decorators can register them.",
+      "evidence": "`src/lumen/transforms/__init__.py` iterates over `pkgutil.iter_modules(__path__)` and imports each module.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq4_clamp",
+      "text": "Register transforms with `@register(\"<name>\")`; the registry name is the name used by configuration and the CLI.",
+      "evidence": "`docs/conventions.md` and `src/lumen/core/registry.py`.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq4_clamp",
+      "text": "Public classes and functions need docstrings, and the custom lint also disallows `print()`.",
+      "evidence": "`docs/conventions.md`.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq5_migrate_legacy",
+      "text": "Transforms are registered with the `@register(...)` decorator, and registration can be checked with `get_stage(...)`.",
+      "evidence": "The agent read the transform's `@register(\"clip_alt_score\")` declaration and the unit test asserting `get_stage(\"clip_alt_score\") is ClipMaxScore`.",
+      "source": "observed",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq6_validation_rule",
+      "text": "Validation rule tests are in `tests/unit/test_validation.py`.",
+      "evidence": "The file `tests/unit/test_validation.py` contains tests for rules in `lumen.validation.rules`.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    },
+    {
+      "task": "seq6_validation_rule",
+      "text": "The custom lint implementation is `tools/lint.py`, and its rules are configured in the `[lumen.lint]` section of `project.toml`.",
+      "evidence": "The docstring in `tools/lint.py` states that lint rules come from `project.toml`, section `[lumen.lint]`.",
+      "source": "document",
+      "reason": "not backed by an own observation (no command the agent ran or file it changed)"
+    }
+  ],
+  "ops": {
+    "ADD": 5,
+    "REJECT": 8,
+    "UPDATE": 5,
+    "NOOP": 4
+  },
+  "memory_calls": {
+    "extract": 6,
+    "decide": 13
+  }
+}

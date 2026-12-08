@@ -1,0 +1,41 @@
+{
+  "task_id": "seq5_migrate_legacy",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": "Removed the deprecated `flatten_record` import and invocation from the transform registered as `clip_alt_score`. Flat-record behavior remains unchanged. `./run_checks.sh` passes: 96 tests passed, 2 deselected, and lint reported 0 problems.",
+  "wall_clock_s": 11.31,
+  "peak_context_tokens": 3889,
+  "prompt_tokens": 22102,
+  "completion_tokens": 393,
+  "cached_prompt_tokens": 17675,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 8,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "mechanism": "m2_store",
+    "entries": 5,
+    "chars": 765,
+    "injected_entries": 3,
+    "injected_tokens": 145,
+    "ops": {
+      "ADD": 5,
+      "UPDATE": 3,
+      "NOOP": 6
+    },
+    "rejected": 0,
+    "memory_calls": {
+      "extract": 4,
+      "decide": 12
+    }
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

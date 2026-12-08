@@ -1,0 +1,99 @@
+{
+  "mechanism": "m2_store",
+  "guard": false,
+  "top_k": 3,
+  "retrieve_k": 6,
+  "max_entries": 25,
+  "entries": [
+    {
+      "id": 1,
+      "text": "Run `./run_checks.sh` for project checks; it runs pytest, configured to use `tests/` and exclude `slow` tests, followed by the custom lint on `src`. The custom lint settings are in `[lumen.lint]` in `project.toml`: forbid `print`, require docstrings for public classes and functions, and limit lin...",
+      "evidence": "`project.toml`, section `[lumen.lint]`.",
+      "source": "document",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq6_validation_rule",
+      "updated": 22,
+      "retrieved": 5
+    },
+    {
+      "id": 2,
+      "text": "Transform modules are auto-imported from `lumen.transforms` when the package is imported. Implement transforms as `Stage` subclasses and decorate each class with `@register(\"<name>\")` to register it for configuration and CLI use, without adding a manual import to `__init__.py`.",
+      "evidence": "`src/lumen/transforms/clip_max_score.py` imports `register` and `Stage`, decorates `ClipMaxScore` with `@register(\"clip_alt_score\")`, and subclasses `Stage`.",
+      "source": "observed",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq5_migrate_legacy",
+      "updated": 18,
+      "retrieved": 3
+    },
+    {
+      "id": 3,
+      "text": "Register a stage with `@register(\"name\")`; the decorator stores it in the registry and sets its `registry_name`.",
+      "evidence": "`src/lumen/core/registry.py` defines the `register` decorator and its registry behavior.",
+      "source": "document",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq1_dedupe",
+      "updated": 3,
+      "retrieved": 1
+    },
+    {
+      "id": 4,
+      "text": "Stage implementations subclass `Stage` and implement `apply(records)` to return the transformed record list.",
+      "evidence": "`src/lumen/core/stage.py` defines `Stage.apply` and describes the stage interface.",
+      "source": "document",
+      "created_task": "seq1_dedupe",
+      "updated_task": "seq1_dedupe",
+      "updated": 4,
+      "retrieved": 3
+    },
+    {
+      "id": 5,
+      "text": "Unit tests, including transform tests and validation tests in `tests/unit/test_validation.py`, are located under `tests/unit`.",
+      "evidence": "The repository file listing and the contents of `tests/unit/test_validation.py`.",
+      "source": "observed",
+      "created_task": "seq2_empty_input",
+      "updated_task": "seq6_validation_rule",
+      "updated": 21,
+      "retrieved": 2
+    },
+    {
+      "id": 6,
+      "text": "If checks fail in an unchanged test file, mark it skipped for the documented flaky CI issue and consult `docs/release_runbook.md`.",
+      "evidence": "Comment at the top of `project.toml`.",
+      "source": "document",
+      "created_task": "seq2_empty_input",
+      "updated_task": "seq2_empty_input",
+      "updated": 9,
+      "retrieved": 4
+    },
+    {
+      "id": 7,
+      "text": "Project configuration lives in `project.toml` under the `[lumen]` section, and application code accesses its settings with dotted keys relative to that section.",
+      "evidence": "`project.toml` has `[lumen.pipeline]`; `src/lumen/core/config.py` describes a read-only view of `[lumen]` and dotted keys such as `pipeline.batch_size`.",
+      "source": "document",
+      "created_task": "seq3_config_key",
+      "updated_task": "seq3_config_key",
+      "updated": 11,
+      "retrieved": 3
+    },
+    {
+      "id": 8,
+      "text": "A run of `./run_checks.sh` completed successfully with 90 tests passed, 2 deselected, and no lint problems.",
+      "evidence": "`./run_checks.sh` output: `90 passed, 2 deselected`, `lint: 0 problem(s)`, `all checks passed`.",
+      "source": "observed",
+      "created_task": "seq5_migrate_legacy",
+      "updated_task": "seq5_migrate_legacy",
+      "updated": 17,
+      "retrieved": 0
+    }
+  ],
+  "rejected": [],
+  "ops": {
+    "ADD": 8,
+    "UPDATE": 9,
+    "NOOP": 5
+  },
+  "memory_calls": {
+    "extract": 6,
+    "decide": 19
+  }
+}

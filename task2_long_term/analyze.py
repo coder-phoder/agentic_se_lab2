@@ -117,6 +117,8 @@ def injected_memory(entries: list[dict]) -> tuple[str, int, float]:
 
 
 def collect(logs: Path, use_all: bool) -> tuple[list[dict], dict]:
+    if not logs.is_dir():
+        return [], {}
     runs = []
     for run_dir in sorted(p for p in logs.iterdir() if p.is_dir()):
         match = RUN_RE.match(run_dir.name)
@@ -469,7 +471,7 @@ def main() -> None:
 
     rows, run_info = collect(args.logs, args.all)
     if not rows:
-        raise SystemExit(f"no run directories in {args.logs}")
+        raise SystemExit(f"no run directories in {args.logs} (run ./task2_long_term/run_task2.sh collect first)")
     out = args.out
     out.mkdir(parents=True, exist_ok=True)
     write_csv(out / "all_trajectories.csv", rows)

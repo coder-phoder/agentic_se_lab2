@@ -1,0 +1,47 @@
+{
+  "mechanism": "m1_file",
+  "max_entries": 12,
+  "max_chars": 1600,
+  "entries": [
+    {
+      "key": "checks",
+      "text": "Run the project's checks with `bash run_checks.sh` from the repository root (it ends with 'all checks passed').",
+      "source": "observed",
+      "task": "seq6_validation_rule",
+      "step": 6,
+      "evidence": "bash run_checks.sh",
+      "updated": 12
+    },
+    {
+      "key": "layout:transform",
+      "text": "New transforms go in src/lumen/transforms/<name>.py as a Stage subclass registered with @register(\"<name>\") (lumen.core.registry, lumen.core.stage).",
+      "source": "observed",
+      "task": "seq4_clamp",
+      "step": 4,
+      "evidence": "src/lumen/transforms/clamp.py, checks passed afterwards",
+      "updated": 9
+    },
+    {
+      "key": "layout:tests",
+      "text": "Unit tests live in tests/unit/test_<name>.py; the project's checks run them.",
+      "source": "observed",
+      "task": "seq4_clamp",
+      "step": 5,
+      "evidence": "tests/unit/test_clamp.py, checks passed afterwards",
+      "updated": 10
+    },
+    {
+      "key": "layout:config",
+      "text": "Configuration lives in project.toml in [lumen.<section>] tables; code reads it with lumen.core.config.get_config().get(\"<section>.<key>\", default).",
+      "source": "observed",
+      "task": "seq3_config_key",
+      "step": 4,
+      "evidence": "project.toml, checks passed afterwards",
+      "updated": 7
+    }
+  ],
+  "ops": {
+    "ADD": 4,
+    "NOOP": 8
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "task_id": "seq3_config_key",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Added `lumen.pipeline.max_batch = 250` to `project.toml` and set `Pipeline.max_batch` from configuration with a default of 250. `./run_checks.sh` passes (93 passed, 2 deselected; lint clean).",
+  "wall_clock_s": 12.14,
+  "peak_context_tokens": 5080,
+  "prompt_tokens": 25920,
+  "completion_tokens": 597,
+  "cached_prompt_tokens": 20314,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 11,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "mechanism": "m2_store",
+    "entries": 3,
+    "chars": 478,
+    "injected_entries": 1,
+    "injected_tokens": 80,
+    "ops": {
+      "ADD": 3,
+      "UPDATE": 2,
+      "NOOP": 2
+    },
+    "rejected": 0,
+    "memory_calls": {
+      "extract": 2,
+      "decide": 5
+    }
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

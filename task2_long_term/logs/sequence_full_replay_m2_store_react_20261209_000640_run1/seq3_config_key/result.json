@@ -1,0 +1,41 @@
+{
+  "task_id": "seq3_config_key",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Added `pipeline.max_batch = 250` to `project.toml` and set `Pipeline.max_batch` from configuration, defaulting to 250. `./run_checks.sh` passes: 90 passed, 2 deselected; lint clean.",
+  "wall_clock_s": 13.56,
+  "peak_context_tokens": 4734,
+  "prompt_tokens": 24212,
+  "completion_tokens": 615,
+  "cached_prompt_tokens": 18920,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "mechanism": "m2_store",
+    "entries": 6,
+    "chars": 836,
+    "injected_entries": 2,
+    "injected_tokens": 123,
+    "ops": {
+      "ADD": 6,
+      "UPDATE": 1,
+      "NOOP": 2
+    },
+    "rejected": 0,
+    "memory_calls": {
+      "extract": 2,
+      "decide": 6
+    }
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}
