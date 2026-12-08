@@ -63,6 +63,7 @@ step_analyze() {
   echo "== results table";       (cd "$T1" && $PY analyze.py)
   echo "== budget breakdown";    (cd "$T1" && $PY budget_breakdown.py)
   echo "== compaction report";   (cd "$T1" && $PY compaction_report.py)
+  echo "== extra numbers";      (cd "$T1" && $PY extra_stats.py)
   echo "outputs in $T1/results/"
 }
 

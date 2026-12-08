@@ -1,0 +1,200 @@
+{
+  "successes_per_run": {
+    "full_replay": {
+      "run1": 5,
+      "run2": 5,
+      "run3": 5
+    },
+    "sliding_window": {
+      "run1": 6,
+      "run2": 6,
+      "run3": 7
+    },
+    "observation_shaping": {
+      "run1": 5,
+      "run2": 5,
+      "run3": 7
+    },
+    "compaction": {
+      "run1": 5,
+      "run2": 6,
+      "run3": 5
+    }
+  },
+  "cached_prompt_share": {
+    "full_replay": {
+      "prompt_tokens": 281270,
+      "cached_prompt_tokens": 166414,
+      "share": 0.592
+    },
+    "sliding_window": {
+      "prompt_tokens": 640452,
+      "cached_prompt_tokens": 155957,
+      "share": 0.244
+    },
+    "observation_shaping": {
+      "prompt_tokens": 784992,
+      "cached_prompt_tokens": 222044,
+      "share": 0.283
+    },
+    "compaction": {
+      "prompt_tokens": 775794,
+      "cached_prompt_tokens": 407647,
+      "share": 0.525
+    }
+  },
+  "always_solved_questions": [
+    "explore_closed_todos",
+    "explore_dead_config",
+    "explore_deprecated_api",
+    "explore_legacy_untested",
+    "explore_name_mismatch"
+  ],
+  "on_always_solved": {
+    "full_replay": {
+      "trajectories": 15,
+      "mean_prompt_tokens": 10032,
+      "mean_completion_tokens": 315,
+      "mean_steps": 4.1,
+      "cost_per_question_usd": 0.00077
+    },
+    "sliding_window": {
+      "trajectories": 15,
+      "mean_prompt_tokens": 10052,
+      "mean_completion_tokens": 292,
+      "mean_steps": 4.3,
+      "cost_per_question_usd": 0.00082
+    },
+    "observation_shaping": {
+      "trajectories": 15,
+      "mean_prompt_tokens": 11131,
+      "mean_completion_tokens": 372,
+      "mean_steps": 5.3,
+      "cost_per_question_usd": 0.0013
+    },
+    "compaction": {
+      "trajectories": 15,
+      "mean_prompt_tokens": 15379,
+      "mean_completion_tokens": 548,
+      "mean_steps": 6.2,
+      "cost_per_question_usd": 0.00105
+    }
+  },
+  "reads": {
+    "full_replay": {
+      "read_file": 37,
+      "repeated_reads": 0,
+      "trajectories_with_notes_write": 0,
+      "per_question": {
+        "explore_closed_todos": {
+          "repeated": 0,
+          "read_file": 3
+        },
+        "explore_dead_config": {
+          "repeated": 0,
+          "read_file": 8
+        },
+        "explore_deprecated_api": {
+          "repeated": 0,
+          "read_file": 15
+        },
+        "explore_unused_stages": {
+          "repeated": 0,
+          "read_file": 3
+        },
+        "explore_wrong_docstrings": {
+          "repeated": 0,
+          "read_file": 8
+        }
+      }
+    },
+    "sliding_window": {
+      "read_file": 47,
+      "repeated_reads": 2,
+      "trajectories_with_notes_write": 0,
+      "per_question": {
+        "explore_closed_todos": {
+          "repeated": 0,
+          "read_file": 3
+        },
+        "explore_dead_config": {
+          "repeated": 0,
+          "read_file": 9
+        },
+        "explore_deprecated_api": {
+          "repeated": 0,
+          "read_file": 15
+        },
+        "explore_unused_stages": {
+          "repeated": 2,
+          "read_file": 5
+        },
+        "explore_wrong_docstrings": {
+          "repeated": 0,
+          "read_file": 15
+        }
+      }
+    },
+    "observation_shaping": {
+      "read_file": 80,
+      "repeated_reads": 12,
+      "trajectories_with_notes_write": 0,
+      "per_question": {
+        "explore_closed_todos": {
+          "repeated": 0,
+          "read_file": 3
+        },
+        "explore_dead_config": {
+          "repeated": 5,
+          "read_file": 18
+        },
+        "explore_deprecated_api": {
+          "repeated": 0,
+          "read_file": 15
+        },
+        "explore_unused_stages": {
+          "repeated": 0,
+          "read_file": 6
+        },
+        "explore_wrong_docstrings": {
+          "repeated": 7,
+          "read_file": 38
+        }
+      }
+    },
+    "compaction": {
+      "read_file": 207,
+      "repeated_reads": 31,
+      "trajectories_with_notes_write": 18,
+      "per_question": {
+        "explore_closed_todos": {
+          "repeated": 0,
+          "read_file": 3
+        },
+        "explore_dead_config": {
+          "repeated": 0,
+          "read_file": 6
+        },
+        "explore_deprecated_api": {
+          "repeated": 0,
+          "read_file": 16
+        },
+        "explore_unused_stages": {
+          "repeated": 1,
+          "read_file": 9
+        },
+        "explore_wrong_docstrings": {
+          "repeated": 30,
+          "read_file": 173
+        }
+      }
+    }
+  },
+  "compaction": {
+    "trajectories": 21,
+    "trajectories_with_compaction": 9,
+    "compactions": 39,
+    "missing_summary_fields": 0,
+    "scratchpad_restored": 8
+  }
+}
