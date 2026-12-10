@@ -64,6 +64,8 @@ cost of every call to six decimals.
 
 ### Lever 1: cascade (baseline: luna alone)
 
+**Failure signal of the cascade** (only what an agent may see; the hidden check is never used): tier 1 (gpt-4o-mini) escalates when the task was not submitted, or when the project's own checks (tests and lint, the same ones `run_checks.sh` runs) fail in the final project. The project is then reset and tier 2 (gpt-6-luna) starts again with a fresh conversation. Both tiers write into the same `llm.jsonl`, so both are priced.
+
 | configuration | task runs | success | model $ / success | vs baseline | full $ / success (T1-T4) | latency s / task | cached share | escalated |
 |---|---|---|---|---|---|---|---|---|
 | baseline_luna (baseline) | 20 | 20/20 (100%) | $0.00153 | - | $10.00 | 31.7 | 80% | - |
@@ -100,6 +102,8 @@ model cost, and a failed task adds another $10 of rework. T4 is more than 99.9 %
 the success rate matters far more than the price per call. That is also why the weak model is expensive: baseline_mini
 costs $30.02 per success, of which T3 (the model cost of its failed runs) is $0.01528, about 7 times its T1 of $0.00204.
 T2 and T4 are estimates (shared prices from `pricing.json`), T1 and T3 are measured.
+
+**Cost per completed task run** (all runs, failed ones included, model calls only): luna alone $0.00153, mini alone $0.00717, cascade $0.00719; sliding window moving every step $0.00481, blocked window $0.00154. Per run the cascade costs about as much as mini alone and 4.7 times luna alone, but it solves 16 of 20 task runs instead of 10 of 20.
 
 ### The levers
 
