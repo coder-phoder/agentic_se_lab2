@@ -1,0 +1,30 @@
+{
+  "task_id": "bench03_negative_amounts",
+  "steps": 20,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the money helpers in `src/lumen/util/money.py`: `to_cents` now applies a leading negative sign to the full parsed amount, and `format_cents` formats negative cents using the absolute value and an explicit sign, avoiding floor-division errors. Verification: `./run_checks.sh` passed (90 passed, 2 deselected; lint clean).",
+  "wall_clock_s": 42.480000000000004,
+  "peak_context_tokens": 7920,
+  "prompt_tokens": 77708,
+  "completion_tokens": 2029,
+  "cached_prompt_tokens": 64143,
+  "calls": 20,
+  "cache_hits": 0,
+  "tool_calls": 28,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 2,
+    "escalated": true,
+    "escalation_reason": "lint fails",
+    "tier1_model": "openai.gpt-4o-mini",
+    "tier2_model": "openai.gpt-6-luna"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.18s\n"
+  },
+  "success": true
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 10,
+  "stop_reason": "submitted",
+  "submitted": "Fixed Pipeline() default stage loading in src/lumen/core/pipeline.py. It now loads the configured `pipeline.default_stages` key (matching project.toml) and imports the transform package to register stages before resolving them. Explicitly supplied stage lists remain unchanged. Checks pass: `./run_checks.sh` (90 passed, 2 deselected; lint clean), and integration tests (2 passed).",
+  "wall_clock_s": 92.42,
+  "peak_context_tokens": 10003,
+  "prompt_tokens": 71946,
+  "completion_tokens": 1699,
+  "cached_prompt_tokens": 61269,
+  "calls": 10,
+  "cache_hits": 0,
+  "tool_calls": 24,
+  "tool_errors": 1,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.17s\n"
+  },
+  "success": true
+}

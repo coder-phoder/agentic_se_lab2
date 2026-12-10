@@ -1,0 +1,35 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_blocked/explore_blocked_window_none_react_20261210_012146_run1
+    explore_legacy_untested      OK  steps=4   tokens=5679     peak_ctx=2357    stop=submitted
+    explore_unused_stages        OK  steps=8   tokens=37626    peak_ctx=7660    stop=submitted
+    explore_deprecated_api       OK  steps=4   tokens=9771     peak_ctx=4939    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_dead_config          OK  steps=4   tokens=14067    peak_ctx=6921    stop=submitted
+    explore_closed_todos         OK  steps=3   tokens=5407     peak_ctx=3014    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=11923    peak_ctx=5510    stop=submitted
+    explore_wrong_docstrings     OK  steps=11  tokens=52495    peak_ctx=7233    stop=submitted
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_blocked/explore_blocked_window_none_react_20261210_012146_run2
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_legacy_untested      OK  steps=3   tokens=4188     peak_ctx=2362    stop=submitted
+    explore_unused_stages        OK  steps=8   tokens=37097    peak_ctx=6895    stop=submitted
+    explore_deprecated_api       OK  steps=4   tokens=9374     peak_ctx=4558    stop=submitted
+    explore_dead_config          OK  steps=5   tokens=21747    peak_ctx=7333    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_closed_todos         OK  steps=4   tokens=7640     peak_ctx=3003    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=11948    peak_ctx=5509    stop=submitted
+    explore_wrong_docstrings     OK  steps=7   tokens=32777    peak_ctx=7524    stop=submitted
+
+{
+  "label": "explore_blocked_window_none_react",
+  "tasks": 7,
+  "runs": 2,
+  "rows": 14,
+  "finished": true,
+  "success_rate": 1.0,
+  "total_prompt_tokens": 250693,
+  "total_completion_tokens": 11046,
+  "mean_steps": 5.21,
+  "wall_clock_s": 367.8,
+  "calls": 73,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_blocked/results.json

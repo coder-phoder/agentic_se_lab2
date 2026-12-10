@@ -1,0 +1,30 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": "The delimiter argument in CsvSource was fixed to ensure it is used correctly during initialization, allowing it to override the delimiter from the configuration.",
+  "wall_clock_s": 12.66,
+  "peak_context_tokens": 3477,
+  "prompt_tokens": 14659,
+  "completion_tokens": 391,
+  "cached_prompt_tokens": 10752,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 8,
+  "tool_errors": 1,
+  "policy_stats": {
+    "attempts": 1,
+    "escalated": false,
+    "escalation_reason": null,
+    "tier1_model": "openai.gpt-4o-mini",
+    "tier2_model": null
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}

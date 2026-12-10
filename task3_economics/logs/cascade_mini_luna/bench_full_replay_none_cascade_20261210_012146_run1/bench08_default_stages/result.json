@@ -1,0 +1,32 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 12,
+  "stop_reason": "submitted",
+  "submitted": [
+    "The default stages in the pipeline weren't being correctly fetched from the configuration, as the key in the config was misnamed. It was changed from 'pipeline.default_stage' to 'pipeline.default_stages' in 'src/lumen/core/pipeline.py'."
+  ],
+  "wall_clock_s": 16.17,
+  "peak_context_tokens": 4899,
+  "prompt_tokens": 34200,
+  "completion_tokens": 349,
+  "cached_prompt_tokens": 28288,
+  "calls": 12,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 1,
+    "escalated": false,
+    "escalation_reason": null,
+    "tier1_model": "openai.gpt-4o-mini",
+    "tier2_model": null
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}

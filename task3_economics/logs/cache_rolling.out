@@ -1,0 +1,36 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_rolling/explore_sliding_window_none_react_20261210_012146_run1
+    explore_legacy_untested      OK  steps=4   tokens=5696     peak_ctx=2362    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_unused_stages        FAIL steps=30  tokens=148050   peak_ctx=7491    stop=max_steps
+    explore_deprecated_api       OK  steps=4   tokens=9344     peak_ctx=4558    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_dead_config          OK  steps=5   tokens=20041    peak_ctx=7181    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7609     peak_ctx=2995    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=11904    peak_ctx=5511    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_wrong_docstrings     OK  steps=12  tokens=64133    peak_ctx=7456    stop=submitted
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_rolling/explore_sliding_window_none_react_20261210_012146_run2
+    explore_legacy_untested      OK  steps=4   tokens=5717     peak_ctx=2357    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_unused_stages        FAIL steps=29  tokens=133883   peak_ctx=7512    stop=submitted
+    explore_deprecated_api       OK  steps=4   tokens=9372     peak_ctx=4563    stop=submitted
+    explore_dead_config          OK  steps=23  tokens=67634    peak_ctx=4867    stop=submitted
+    explore_closed_todos         FAIL steps=3   tokens=5394     peak_ctx=3007    stop=submitted
+    explore_name_mismatch        OK  steps=3   tokens=5833     peak_ctx=3482    stop=submitted
+    explore_wrong_docstrings     OK  steps=22  tokens=122519   peak_ctx=7527    stop=submitted
+
+{
+  "label": "explore_sliding_window_none_react",
+  "tasks": 7,
+  "runs": 2,
+  "rows": 14,
+  "finished": true,
+  "success_rate": 0.786,
+  "total_prompt_tokens": 595806,
+  "total_completion_tokens": 21323,
+  "mean_steps": 10.79,
+  "wall_clock_s": 625.4,
+  "calls": 151,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task3/cache_rolling/results.json

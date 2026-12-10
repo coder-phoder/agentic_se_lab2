@@ -1,0 +1,47 @@
+{
+  "task_id": "bench04_thousands_sep",
+  "steps": 45,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 112.04,
+  "peak_context_tokens": 14572,
+  "prompt_tokens": 362185,
+  "completion_tokens": 4893,
+  "cached_prompt_tokens": 340352,
+  "calls": 45,
+  "cache_hits": 0,
+  "tool_calls": 48,
+  "tool_errors": 23,
+  "policy_stats": {
+    "attempts": 3,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      },
+      {
+        "attempt": 2,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      },
+      {
+        "attempt": 3,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      }
+    ],
+    "mode": "retry_sequential"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "cents(\"12,50\") == 1250\n        assert to_cents(\"12.50\") == 1250\n        assert to_cents(\"7\") == 700\n        assert to_cents(\"0,05\") == 5\n>       assert to_cents(\"-1.234,56\") == -123456\nE       AssertionError: assert -123 == -123456\nE        +  where -123 = to_cents('-1.234,56')\n\ntests/hidden/test_bench04_thousands_sep.py:15: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench04_thousands_sep.py::test_thousands_separators\nFAILED tests/hidden/test_bench04_thousands_sep.py::test_simple_amounts_still_work\n2 failed in 0.03s\n"
+  },
+  "success": false
+}

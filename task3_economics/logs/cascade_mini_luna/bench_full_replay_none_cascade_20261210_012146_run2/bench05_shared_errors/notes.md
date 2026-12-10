@@ -1,0 +1,1 @@
+Fixed the shared error reporting issue in the pipeline. Changed the errors list to an instance variable. Verified that all tests pass.

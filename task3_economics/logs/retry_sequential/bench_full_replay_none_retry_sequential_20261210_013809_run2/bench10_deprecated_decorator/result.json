@@ -1,0 +1,47 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 39,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 112.75,
+  "peak_context_tokens": 22944,
+  "prompt_tokens": 421384,
+  "completion_tokens": 3824,
+  "cached_prompt_tokens": 398208,
+  "calls": 38,
+  "cache_hits": 0,
+  "tool_calls": 67,
+  "tool_errors": 2,
+  "policy_stats": {
+    "attempts": 3,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      },
+      {
+        "attempt": 2,
+        "steps": 13,
+        "stop": "submitted",
+        "oracle_success": false
+      },
+      {
+        "attempt": 3,
+        "steps": 11,
+        "stop": "token_budget",
+        "oracle_success": false
+      }
+    ],
+    "mode": "retry_sequential"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "e import Pipeline\nE     File \"/home/gouthami/lab/agentic_se_lab2/runs/task3/retry_sequential/bench_full_replay_none_retry_sequential_20261210_013809_run2/workspace_bench10_deprecated_decorator/src/lumen/core/pipeline.py\", line 29\nE       print(f\"After applying {type(stage).__name__}: {current}\")\nE       ^^^^^\nE   SyntaxError: expected 'except' or 'finally' block\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench10_deprecated_decorator.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.11s\n"
+  },
+  "success": false
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 43,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 120.89,
+  "peak_context_tokens": 14362,
+  "prompt_tokens": 408083,
+  "completion_tokens": 3785,
+  "cached_prompt_tokens": 393088,
+  "calls": 42,
+  "cache_hits": 0,
+  "tool_calls": 49,
+  "tool_errors": 28,
+  "policy_stats": {
+    "attempts": 3,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      },
+      {
+        "attempt": 2,
+        "steps": 15,
+        "stop": "max_steps",
+        "oracle_success": false
+      },
+      {
+        "attempt": 3,
+        "steps": 13,
+        "stop": "token_budget",
+        "oracle_success": false
+      }
+    ],
+    "mode": "retry_sequential"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "entic_se_lab2/runs/task3/retry_sequential/bench_full_replay_none_retry_sequential_20261210_013809_run1/workspace_bench05_shared_errors/src/lumen/core/pipeline.py\", line 5\nE       from lumen.core.errors import LumenError\\nfrom typing import Optional\nE                                                ^\nE   SyntaxError: unexpected character after line continuation character\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench05_shared_errors.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.12s\n"
+  },
+  "success": false
+}

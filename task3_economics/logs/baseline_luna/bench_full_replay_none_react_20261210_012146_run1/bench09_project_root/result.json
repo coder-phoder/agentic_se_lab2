@@ -1,0 +1,24 @@
+{
+  "task_id": "bench09_project_root",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `project_root()` in `src/lumen/core/config.py` to search for the repository\u2019s actual marker, `project.toml`, instead of `pyproject.toml`. Verified with `./run_checks.sh`: 90 passed, 2 deselected, lint passed.",
+  "wall_clock_s": 11.27,
+  "peak_context_tokens": 6646,
+  "prompt_tokens": 25334,
+  "completion_tokens": 480,
+  "cached_prompt_tokens": 18211,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 13,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.19s\n"
+  },
+  "success": true
+}

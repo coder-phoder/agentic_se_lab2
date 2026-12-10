@@ -1,0 +1,24 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 9,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `CsvSource` so an explicitly provided delimiter is used; the configured delimiter is now only used when the argument is `None`. The bug was the constructor's `delimiter and config_value` expression, which selected the configuration value instead of the caller's delimiter. Checks passed: 90 tests, lint clean.",
+  "wall_clock_s": 24.31,
+  "peak_context_tokens": 5154,
+  "prompt_tokens": 30014,
+  "completion_tokens": 602,
+  "cached_prompt_tokens": 24339,
+  "calls": 9,
+  "cache_hits": 0,
+  "tool_calls": 13,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.15s\n"
+  },
+  "success": true
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `CsvSource` to use the supplied delimiter when it is not `None`, falling back to the configured delimiter only when omitted. The bug was a truthiness expression that discarded the supplied argument and always fetched project configuration. Verification: `./run_checks.sh` passed (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 17.79,
+  "peak_context_tokens": 4507,
+  "prompt_tokens": 18467,
+  "completion_tokens": 519,
+  "cached_prompt_tokens": 13526,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.16s\n"
+  },
+  "success": true
+}
