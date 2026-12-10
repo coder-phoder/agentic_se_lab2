@@ -1,0 +1,28 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/retry_independent/bench_full_replay_none_retry_independent_20261210_013809_run1
+    bench02_validation_index     OK  steps=37  tokens=101552   peak_ctx=6022    stop=submitted
+    bench03_negative_amounts     FAIL steps=37  tokens=100783   peak_ctx=5716    stop=max_steps
+    bench04_thousands_sep        FAIL steps=29  tokens=66308    peak_ctx=5455    stop=submitted
+    bench05_shared_errors        FAIL steps=35  tokens=128311   peak_ctx=6480    stop=submitted
+    bench10_deprecated_decorator FAIL steps=45  tokens=230851   peak_ctx=9342    stop=max_steps
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/retry_independent/bench_full_replay_none_retry_independent_20261210_013809_run2
+    bench02_validation_index     OK  steps=11  tokens=28611    peak_ctx=5000    stop=submitted
+    bench03_negative_amounts     FAIL steps=41  tokens=138264   peak_ctx=7663    stop=submitted
+    bench04_thousands_sep        FAIL steps=21  tokens=44096    peak_ctx=3862    stop=submitted
+    bench05_shared_errors        FAIL steps=40  tokens=132203   peak_ctx=6552    stop=submitted
+    bench10_deprecated_decorator FAIL steps=45  tokens=190304   peak_ctx=8747    stop=max_steps
+
+{
+  "label": "bench_full_replay_none_retry_independent",
+  "tasks": 5,
+  "runs": 2,
+  "rows": 10,
+  "finished": true,
+  "success_rate": 0.2,
+  "total_prompt_tokens": 1143502,
+  "total_completion_tokens": 17781,
+  "mean_steps": 34.1,
+  "wall_clock_s": 730.4,
+  "calls": 341,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task3/retry_independent/results.json

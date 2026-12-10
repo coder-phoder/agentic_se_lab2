@@ -1,0 +1,1 @@
+- The transformation tests fail because the `apply` method in `ScaleValue` raises an error if the expected field is missing. Changing this behavior to skip records without the field instead of raising an error is necessary. This should also be added to other transformations where applicable.

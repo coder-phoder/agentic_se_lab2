@@ -1,0 +1,24 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 89.75,
+  "peak_context_tokens": 18591,
+  "prompt_tokens": 293747,
+  "completion_tokens": 2700,
+  "cached_prompt_tokens": 267776,
+  "calls": 30,
+  "cache_hits": 0,
+  "tool_calls": 65,
+  "tool_errors": 19,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "URES ===================================\n______________ test_deprecated_functions_still_return_their_value ______________\n\n    def test_deprecated_functions_still_return_their_value():\n>       assert coerce({\"a\": 1}) == {\"a\": \"1\"}\nE       AssertionError: assert None == {'a': '1'}\nE        +  where None = coerce({'a': 1})\n\ntests/hidden/test_bench10_deprecated_decorator.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench10_deprecated_decorator.py::test_deprecated_functions_still_return_their_value\n1 failed in 0.04s\n"
+  },
+  "success": false
+}

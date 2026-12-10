@@ -1,0 +1,1 @@
+Fixed issues with handling negative amounts (refunds) in the pipeline by updating the transformations in clip_min_amount and clip_max_amount to correctly process negative values.

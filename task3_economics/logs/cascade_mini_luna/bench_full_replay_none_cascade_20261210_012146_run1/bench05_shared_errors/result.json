@@ -1,0 +1,30 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 37,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `Pipeline.errors` being a mutable class attribute shared across every pipeline instance. It is now initialized as a fresh list for each instance, preventing errors from one pipeline leaking into another. Verified with `./run_checks.sh` (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 89.16,
+  "peak_context_tokens": 12880,
+  "prompt_tokens": 250550,
+  "completion_tokens": 2118,
+  "cached_prompt_tokens": 224565,
+  "calls": 37,
+  "cache_hits": 0,
+  "tool_calls": 46,
+  "tool_errors": 14,
+  "policy_stats": {
+    "attempts": 2,
+    "escalated": true,
+    "escalation_reason": "not submitted (max_steps)",
+    "tier1_model": "openai.gpt-4o-mini",
+    "tier2_model": "openai.gpt-6-luna"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.19s\n"
+  },
+  "success": true
+}

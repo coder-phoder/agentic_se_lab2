@@ -1,0 +1,24 @@
+{
+  "task_id": "bench07_parse_loose",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "The date parsing logic in parse_loose was corrected to properly handle German date format (DD.MM.YYYY) by swapping the month and day.",
+  "wall_clock_s": 11.9,
+  "peak_context_tokens": 3206,
+  "prompt_tokens": 10260,
+  "completion_tokens": 437,
+  "cached_prompt_tokens": 5248,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 6,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.15s\n"
+  },
+  "success": true
+}

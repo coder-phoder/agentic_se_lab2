@@ -1,0 +1,32 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 10,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Fixed the issue in the Pipeline class by changing the configuration key used to retrieve default stages from \"pipeline.default_stage\" to \"pipeline.default_stages\". This ensures the default stages are correctly applied when the Pipeline is instantiated without arguments."
+  ],
+  "wall_clock_s": 12.09,
+  "peak_context_tokens": 4564,
+  "prompt_tokens": 26231,
+  "completion_tokens": 301,
+  "cached_prompt_tokens": 20864,
+  "calls": 10,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 1,
+    "escalated": false,
+    "escalation_reason": null,
+    "tier1_model": "openai.gpt-4o-mini",
+    "tier2_model": null
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}

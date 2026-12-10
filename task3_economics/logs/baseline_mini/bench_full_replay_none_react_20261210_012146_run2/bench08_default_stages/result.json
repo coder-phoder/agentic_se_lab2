@@ -1,0 +1,24 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 15,
+  "stop_reason": "submitted",
+  "submitted": "The issue was caused by the incorrect key \"pipeline.default_stage\" being used to access the default stages from the configuration. I changed it to \"pipeline.default_stages\" in the Pipeline class. All checks passed successfully.",
+  "wall_clock_s": 28.06,
+  "peak_context_tokens": 5214,
+  "prompt_tokens": 43379,
+  "completion_tokens": 428,
+  "cached_prompt_tokens": 37120,
+  "calls": 15,
+  "cache_hits": 0,
+  "tool_calls": 15,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.15s\n"
+  },
+  "success": true
+}

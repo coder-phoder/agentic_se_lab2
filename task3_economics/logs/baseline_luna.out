@@ -1,0 +1,42 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/baseline_luna/bench_full_replay_none_react_20261210_012146_run1
+    bench01_to_str_none          OK  steps=6   tokens=23108    peak_ctx=5724    stop=submitted
+    bench02_validation_index     OK  steps=9   tokens=37262    peak_ctx=5772    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    bench03_negative_amounts     OK  steps=8   tokens=31131    peak_ctx=5110    stop=submitted
+    bench04_thousands_sep        OK  steps=9   tokens=40322    peak_ctx=6018    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    bench05_shared_errors        OK  steps=5   tokens=18732    peak_ctx=5628    stop=submitted
+    bench06_csv_delimiter        OK  steps=9   tokens=30616    peak_ctx=5154    stop=submitted
+    bench07_parse_loose          OK  steps=7   tokens=15703    peak_ctx=3054    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    bench08_default_stages       OK  steps=10  tokens=73645    peak_ctx=10003   stop=submitted
+    bench09_project_root         OK  steps=6   tokens=25814    peak_ctx=6646    stop=submitted
+    bench10_deprecated_decorator OK  steps=8   tokens=49073    peak_ctx=9428    stop=submitted
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task3/baseline_luna/bench_full_replay_none_react_20261210_012146_run2
+[llm_client] RateLimitError, retrying in 60s ...
+    bench01_to_str_none          OK  steps=6   tokens=18144    peak_ctx=4386    stop=submitted
+    bench02_validation_index     OK  steps=7   tokens=26011    peak_ctx=5099    stop=submitted
+    bench03_negative_amounts     OK  steps=8   tokens=30508    peak_ctx=4914    stop=submitted
+    bench04_thousands_sep        OK  steps=9   tokens=40261    peak_ctx=5981    stop=submitted
+    bench05_shared_errors        OK  steps=6   tokens=21769    peak_ctx=5401    stop=submitted
+    bench06_csv_delimiter        OK  steps=6   tokens=18986    peak_ctx=4507    stop=submitted
+    bench07_parse_loose          OK  steps=7   tokens=17326    peak_ctx=3655    stop=submitted
+    bench08_default_stages       OK  steps=11  tokens=75083    peak_ctx=9072    stop=submitted
+    bench09_project_root         OK  steps=6   tokens=24162    peak_ctx=6053    stop=submitted
+    bench10_deprecated_decorator OK  steps=8   tokens=41132    peak_ctx=8131    stop=submitted
+
+{
+  "label": "bench_full_replay_none_react",
+  "tasks": 10,
+  "runs": 2,
+  "rows": 20,
+  "finished": true,
+  "success_rate": 1.0,
+  "total_prompt_tokens": 640295,
+  "total_completion_tokens": 18493,
+  "mean_steps": 7.55,
+  "wall_clock_s": 653.7,
+  "calls": 151,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task3/baseline_luna/results.json
