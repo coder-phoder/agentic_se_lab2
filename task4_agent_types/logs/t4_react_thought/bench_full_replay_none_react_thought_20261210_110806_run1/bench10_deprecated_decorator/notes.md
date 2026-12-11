@@ -1,0 +1,1 @@
+The 'flatten_record' function in 'src/lumen/util/legacy.py' is deprecated and suggests using dedicated transforms instead. This could lead to transforms returning None since they rely on legacy methods.

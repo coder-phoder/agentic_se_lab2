@@ -1,0 +1,1 @@
+Bug fix involves ensuring unique errors related to each pipeline run. Added a method to clear errors at the beginning of each run. This prevents errors from previous runs affecting current pipeline results.

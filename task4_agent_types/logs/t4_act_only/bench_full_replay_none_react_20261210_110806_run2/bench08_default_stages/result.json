@@ -1,0 +1,26 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 12,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Updated the Pipeline class to reference 'pipeline.default_stages' instead of 'pipeline.default_stage'."
+  ],
+  "wall_clock_s": 30.23,
+  "peak_context_tokens": 4842,
+  "prompt_tokens": 30025,
+  "completion_tokens": 557,
+  "cached_prompt_tokens": 24448,
+  "calls": 12,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.12s\n"
+  },
+  "success": true
+}
