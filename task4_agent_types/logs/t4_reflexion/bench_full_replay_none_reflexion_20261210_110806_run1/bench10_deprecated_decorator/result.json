@@ -1,0 +1,35 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "The legacy helper function flatten_record was removed from transform implementations, replaced with a simple copy of records to prevent returning None.",
+  "wall_clock_s": 39.7,
+  "peak_context_tokens": 4935,
+  "prompt_tokens": 20084,
+  "completion_tokens": 1010,
+  "cached_prompt_tokens": 15232,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 15,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 7,
+        "stop": "submitted",
+        "evaluator_pass": true
+      }
+    ],
+    "mode": "reflexion"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "URES ===================================\n______________ test_deprecated_functions_still_return_their_value ______________\n\n    def test_deprecated_functions_still_return_their_value():\n>       assert coerce({\"a\": 1}) == {\"a\": \"1\"}\nE       AssertionError: assert None == {'a': '1'}\nE        +  where None = coerce({'a': 1})\n\ntests/hidden/test_bench10_deprecated_decorator.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench10_deprecated_decorator.py::test_deprecated_functions_still_return_their_value\n1 failed in 0.02s\n"
+  },
+  "success": false
+}

@@ -1,0 +1,39 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_reflexion/bench_full_replay_none_reflexion_20261210_110806_run1
+    bench01_to_str_none          OK  steps=7   tokens=17251    peak_ctx=4332    stop=submitted
+    bench02_validation_index     FAIL steps=19  tokens=48217    peak_ctx=4676    stop=submitted
+    bench03_negative_amounts     FAIL steps=8   tokens=29582    peak_ctx=5875    stop=submitted
+    bench04_thousands_sep        FAIL steps=7   tokens=22373    peak_ctx=4826    stop=submitted
+    bench05_shared_errors        FAIL steps=30  tokens=98749    peak_ctx=7199    stop=max_steps
+    bench06_csv_delimiter        OK  steps=5   tokens=11151    peak_ctx=3835    stop=submitted
+    bench07_parse_loose          OK  steps=6   tokens=13004    peak_ctx=3764    stop=submitted
+    bench08_default_stages       OK  steps=7   tokens=20089    peak_ctx=5063    stop=submitted
+    bench09_project_root         OK  steps=7   tokens=21242    peak_ctx=4560    stop=submitted
+    bench10_deprecated_decorator FAIL steps=7   tokens=21094    peak_ctx=4935    stop=submitted
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_reflexion/bench_full_replay_none_reflexion_20261210_110806_run2
+    bench01_to_str_none          OK  steps=6   tokens=12660    peak_ctx=3706    stop=submitted
+    bench02_validation_index     FAIL steps=30  tokens=93912    peak_ctx=5618    stop=max_steps
+    bench03_negative_amounts     FAIL steps=30  tokens=102065   peak_ctx=6548    stop=max_steps
+    bench04_thousands_sep        FAIL steps=26  tokens=93304    peak_ctx=6301    stop=submitted
+    bench05_shared_errors        FAIL steps=8   tokens=19594    peak_ctx=4226    stop=submitted
+    bench06_csv_delimiter        OK  steps=5   tokens=11066    peak_ctx=3825    stop=submitted
+    bench07_parse_loose          OK  steps=6   tokens=12416    peak_ctx=3618    stop=submitted
+    bench08_default_stages       OK  steps=8   tokens=23454    peak_ctx=5095    stop=submitted
+    bench09_project_root         OK  steps=8   tokens=19074    peak_ctx=4459    stop=submitted
+[llm_client] APITimeoutError, retrying in 2s ...
+    bench10_deprecated_decorator FAIL steps=30  tokens=115920   peak_ctx=7420    stop=max_steps
+
+{
+  "label": "bench_full_replay_none_reflexion",
+  "tasks": 10,
+  "runs": 2,
+  "rows": 20,
+  "finished": true,
+  "success_rate": 0.5,
+  "total_prompt_tokens": 777807,
+  "total_completion_tokens": 28410,
+  "mean_steps": 13.0,
+  "wall_clock_s": 1123.6,
+  "calls": 271,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_reflexion/results.json

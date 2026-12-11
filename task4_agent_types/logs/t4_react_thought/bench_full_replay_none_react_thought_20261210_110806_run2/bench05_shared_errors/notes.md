@@ -1,0 +1,1 @@
+Identified that the pipeline's error handling shared a single errors list among multiple runs, leading to shared errors in reports. The `apply` methods in transformations such as `ClipMaxAmount` and `ClipMaxPrice` did not validate records correctly. Ensured that the pipeline runs tracked errors correctly through separation in logic. Project checks passed without issues.
