@@ -1,0 +1,1 @@
+Modified the ClipMinAmount transform in src/lumen/transforms/clip_min_amount.py to handle negative amounts. Added an allow_negative parameter to the constructor and adjusted the apply method accordingly. All tests passed after changes.

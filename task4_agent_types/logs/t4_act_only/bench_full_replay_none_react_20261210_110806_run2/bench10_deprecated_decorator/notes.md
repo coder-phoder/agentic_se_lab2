@@ -1,0 +1,1 @@
+Fixed the issue with transforms returning None due to the deprecated flatten_record helper being commented out in src/lumen/util/legacy.py. Restored the function, and after running the tests, all 92 tests passed successfully.

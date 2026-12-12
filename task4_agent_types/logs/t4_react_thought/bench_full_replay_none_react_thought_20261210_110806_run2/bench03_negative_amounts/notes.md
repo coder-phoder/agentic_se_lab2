@@ -1,0 +1,1 @@
+Modified 'src/lumen/util/money.py' to log negative amounts during formatting in the 'format_cents' function. All tests passed successfully after the change.

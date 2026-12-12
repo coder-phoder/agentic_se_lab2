@@ -1,0 +1,49 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 98.85,
+  "peak_context_tokens": 7199,
+  "prompt_tokens": 95671,
+  "completion_tokens": 3078,
+  "cached_prompt_tokens": 76672,
+  "calls": 32,
+  "cache_hits": 0,
+  "tool_calls": 30,
+  "tool_errors": 2,
+  "policy_stats": {
+    "attempts": 3,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 10,
+        "stop": "max_steps",
+        "evaluator_pass": false,
+        "reflection": "The software engineering agent failed to complete the task before reaching the step limit, primarily due to ineffective search and read strategies. It should have focused on identifying where error messages are generated and their subsequent use within the pipeline more directly without excessive searching. Instead of attempting to read through multiple files and running tests excessively, the agent could have made quicker assumptions about the existing error handling based on a more concise ana"
+      },
+      {
+        "attempt": 2,
+        "steps": 10,
+        "stop": "max_steps",
+        "evaluator_pass": false,
+        "reflection": "The agent failed to efficiently trace the error reporting logic within the pipeline execution. It focused too early on searching individual files instead of establishing a clear strategy to identify where the pipeline's execution results, including error reporting, are compiled and outputted. It should have started with a broader search for how the pipeline is invoked and where the results are aggregated, rather than fixating on individual files. Additionally, the command used for searching meth"
+      },
+      {
+        "attempt": 3,
+        "steps": 10,
+        "stop": "max_steps",
+        "evaluator_pass": false
+      }
+    ],
+    "mode": "reflexion"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "05_shared_errors.py:1: in <module>\n    from lumen.core.errors import LumenError\nsrc/lumen/__init__.py:3: in <module>\n    from lumen.core.pipeline import Pipeline\nsrc/lumen/core/pipeline.py:10: in <module>\n    class Pipeline:\nsrc/lumen/core/pipeline.py:13: in Pipeline\n    self.errors = []\n    ^^^^\nE   NameError: name 'self' is not defined\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench05_shared_errors.py - NameError: name 'self' is ...\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.07s\n"
+  },
+  "success": false
+}

@@ -1,0 +1,38 @@
+  run 1/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_react_thought/bench_full_replay_none_react_thought_20261210_110806_run1
+    bench01_to_str_none          OK  steps=6   tokens=12405    peak_ctx=3665    stop=submitted
+    bench02_validation_index     OK  steps=10  tokens=29157    peak_ctx=5262    stop=submitted
+    bench03_negative_amounts     FAIL steps=9   tokens=38357    peak_ctx=7074    stop=submitted
+    bench04_thousands_sep        FAIL steps=8   tokens=23147    peak_ctx=5446    stop=submitted
+    bench05_shared_errors        OK  steps=30  tokens=300676   peak_ctx=18765   stop=submitted
+    bench06_csv_delimiter        OK  steps=5   tokens=10477    peak_ctx=3627    stop=submitted
+    bench07_parse_loose          OK  steps=5   tokens=10439    peak_ctx=3615    stop=submitted
+    bench08_default_stages       OK  steps=6   tokens=15460    peak_ctx=4420    stop=submitted
+    bench09_project_root         OK  steps=9   tokens=27757    peak_ctx=4482    stop=submitted
+    bench10_deprecated_decorator FAIL steps=18  tokens=83773    peak_ctx=9908    stop=submitted
+  run 2/2 -> /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_react_thought/bench_full_replay_none_react_thought_20261210_110806_run2
+    bench01_to_str_none          OK  steps=6   tokens=12319    peak_ctx=3597    stop=submitted
+    bench02_validation_index     FAIL steps=30  tokens=145555   peak_ctx=9133    stop=max_steps
+    bench03_negative_amounts     FAIL steps=7   tokens=17269    peak_ctx=4098    stop=submitted
+    bench04_thousands_sep        FAIL steps=7   tokens=16898    peak_ctx=4318    stop=submitted
+    bench05_shared_errors        FAIL steps=21  tokens=80944    peak_ctx=7886    stop=submitted
+    bench06_csv_delimiter        OK  steps=5   tokens=10987    peak_ctx=3804    stop=submitted
+    bench07_parse_loose          OK  steps=5   tokens=10411    peak_ctx=3627    stop=submitted
+    bench08_default_stages       OK  steps=8   tokens=24027    peak_ctx=5231    stop=submitted
+    bench09_project_root         OK  steps=8   tokens=19953    peak_ctx=4683    stop=submitted
+    bench10_deprecated_decorator FAIL steps=30  tokens=349024   peak_ctx=26011   stop=max_steps
+
+{
+  "label": "bench_full_replay_none_react_thought",
+  "tasks": 10,
+  "runs": 2,
+  "rows": 20,
+  "finished": true,
+  "success_rate": 0.6,
+  "total_prompt_tokens": 1211950,
+  "total_completion_tokens": 27085,
+  "mean_steps": 11.65,
+  "wall_clock_s": 923.5,
+  "calls": 233,
+  "cache_hits": 0
+}
+results: /home/gouthami/lab/agentic_se_lab2/runs/task4/t4_react_thought/results.json

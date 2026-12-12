@@ -1,0 +1,26 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 25,
+  "stop_reason": "submitted",
+  "submitted": [
+    "The default pipeline now applies stages configured under 'default_stages' in the project.toml."
+  ],
+  "wall_clock_s": 88.98,
+  "peak_context_tokens": 6569,
+  "prompt_tokens": 90140,
+  "completion_tokens": 869,
+  "cached_prompt_tokens": 82048,
+  "calls": 25,
+  "cache_hits": 0,
+  "tool_calls": 25,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.12s\n"
+  },
+  "success": true
+}

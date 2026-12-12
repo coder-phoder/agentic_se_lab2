@@ -1,0 +1,35 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "The default pipeline behavior has been corrected by changing the configuration key from 'pipeline.default_stage' to 'pipeline.default_stages' in the Pipeline class, allowing it to properly retrieve and apply the default stages from project.toml.",
+  "wall_clock_s": 27.92,
+  "peak_context_tokens": 5063,
+  "prompt_tokens": 19453,
+  "completion_tokens": 636,
+  "cached_prompt_tokens": 14080,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 7,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 7,
+        "stop": "submitted",
+        "evaluator_pass": true
+      }
+    ],
+    "mode": "reflexion"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}

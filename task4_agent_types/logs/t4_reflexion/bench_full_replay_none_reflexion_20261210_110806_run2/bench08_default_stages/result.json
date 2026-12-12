@@ -1,0 +1,35 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the key from 'pipeline.default_stage' to 'pipeline.default_stages' in the 'Pipeline' class constructor.",
+  "wall_clock_s": 20.11,
+  "peak_context_tokens": 5095,
+  "prompt_tokens": 22864,
+  "completion_tokens": 590,
+  "cached_prompt_tokens": 17280,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 8,
+  "tool_errors": 0,
+  "policy_stats": {
+    "attempts": 1,
+    "attempt_log": [
+      {
+        "attempt": 1,
+        "steps": 8,
+        "stop": "submitted",
+        "evaluator_pass": true
+      }
+    ],
+    "mode": "reflexion"
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}
